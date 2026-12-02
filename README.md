@@ -25,7 +25,7 @@ Cada proyecto con página web tendrá aquí su enlace "Abrir", que se ve funcion
 
 ## Perfil
 
-- Máster - Programa Avanzado en Cloud Computing, AWS y Azure (UNIR, título propio, 450 h).
+- Programa Avanzado en Cloud Computing, Arquitecturas y Soluciones (UNIR): título propio de 18 ECTS.
 - Grado Superior DAM y Grado Medio SMIR.
 - Prácticas en ciberseguridad y desarrollo web (firewalls, DMZ, VPN) y en redes e infraestructura.
 - Inglés B2.

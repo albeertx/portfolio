@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CAREER-AGENT · política de privacidad</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b0b0d; color: #d9dde2; font: 16px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px; }
+  h1 { font-size: 26px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; color: #fff; }
+  h2 { font-size: 18px; margin: 32px 0 8px; color: #fff; }
+  .filo { width: 40px; height: 2px; background: #e10600; margin: 0 0 24px; }
+  a { color: #d9dde2; text-decoration-color: #e10600; }
+  p, li { color: #b9c0c7; }
+  small { color: #8b929b; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <div class="filo"></div>
+  <p><small>CAREER-AGENT · última actualización: 2 de diciembre de 2026</small></p>
+
+  <h2>Quién la usa</h2>
+  <p>CAREER-AGENT es una herramienta personal. La usa únicamente su autor, en su propio ordenador y con su propia cuenta de Google. No hay otros usuarios ni se ofrece a terceros.</p>
+
+  <h2>Qué permisos de Gmail usa y para qué</h2>
+  <ul>
+    <li><b>Lectura</b> (<code>gmail.readonly</code>): solo consulta los mensajes con la etiqueta que el autor asigna a sus alertas de empleo, y de los remitentes de alertas que él admite. No abre otros correos ni adjuntos, y no cambia ni borra nada.</li>
+    <li><b>Envío</b> (<code>gmail.send</code>): envía una candidatura a la dirección de selección que una empresa publica, solo cuando el autor lo confirma para ese correo. No lee nada con este permiso.</li>
+    <li><b>Identidad básica</b> (<code>openid</code> y correo): solo para comprobar que la cuenta autorizada es la del autor.</li>
+  </ul>
+
+  <h2>Qué datos guarda</h2>
+  <ul>
+    <li>Del correo no se guarda ningún mensaje: solo los datos de las ofertas extraídas de las alertas (puesto, empresa, lugar y enlace) y una huella de cada mensaje leído para no procesarlo dos veces.</li>
+    <li>El historial de candidaturas, el perfil profesional y los currículums del autor se guardan solo en su ordenador.</li>
+    <li>Los permisos de Google se guardan cifrados en el Administrador de credenciales de Windows, nunca en un archivo ni en texto plano.</li>
+  </ul>
+
+  <h2>A quién se transmiten datos</h2>
+  <ul>
+    <li><b>Google</b>, para leer las alertas y enviar las candidaturas confirmadas.</li>
+    <li><b>Las empresas</b> a las que el autor decide presentar una candidatura, en su portal de empleo o por correo, solo con su confirmación.</li>
+    <li><b>Anthropic (Claude)</b>, cuando el autor usa su asistente para analizar ofertas y preparar textos: procesa la información necesaria para esa tarea, según las condiciones de su servicio.</li>
+  </ul>
+  <p>Los datos obtenidos de Gmail no se venden, no se ceden a terceros, no se usan para publicidad y no se emplean para entrenar modelos de inteligencia artificial. Su uso se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+  <h2>Cómo retirar el acceso</h2>
+  <p>El acceso puede retirarse en cualquier momento desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Al retirarlo, la herramienta deja de leer y de enviar.</p>
+
+  <h2>Contacto</h2>
+  <p>El correo de asistencia que muestra la pantalla de autorización de Google.</p>
+</main>
+</body>
+</html>
